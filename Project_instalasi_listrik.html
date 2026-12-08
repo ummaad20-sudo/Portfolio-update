@@ -196,7 +196,7 @@
   <div class="header">
     <div class="header-deco">
       DAYA.TERPASANG = 1300 VA<br>
-      BEBAN.TOTAL = 940 W<br>
+      BEBAN.TOTAL = 1085 W<br>
       FUSE.MCB = 6 A<br>
       KABEL.NYM = 2.5 mm²<br>
       STATUS: SELESAI ✓
@@ -229,7 +229,7 @@
     </div>
     <div class="stat-card">
       <div class="stat-label">TOTAL BEBAN</div>
-      <div class="stat-val">940 <span style="font-size:14px">W</span></div>
+      <div class="stat-val">1085 <span style="font-size:14px">W</span></div>
       <div class="stat-unit">Seluruh ruangan</div>
     </div>
     <div class="stat-card">
@@ -259,7 +259,7 @@
   <div class="card">
     <div class="card-head">
       <span class="label">KEBUTUHAN DAYA TIAP RUANGAN — TIPE 36</span>
-      <span class="badge">TOTAL 940 W</span>
+      <span class="badge">TOTAL 1085 W</span>
     </div>
     <div class="room-grid">
 
@@ -372,11 +372,11 @@
       <tbody>
         <tr>
           <td class="dim">1</td><td>Ruang Tamu</td><td>20 W</td><td>200 W</td>
-          <td class="r hl">220 W</td><td class="r dim">23.4 %</td>
+          <td class="r hl">220 W</td><td class="r dim">20.3 %</td>
         </tr>
         <tr>
           <td class="dim">2</td><td>Kamar Tidur Utama</td><td>20 W</td><td>400 W</td>
-          <td class="r hl">420 W</td><td class="r dim">44.7 %</td>
+          <td class="r hl">420 W</td><td class="r dim">38.7 %</td>
         </tr>
         <tr>
           <td class="dim">3</td><td>Kamar Tidur 2</td><td>10 W</td><td>200 W</td>
@@ -388,18 +388,18 @@
         </tr>
         <tr>
           <td class="dim">5</td><td>Kamar Mandi</td><td>7 W</td><td>—</td>
-          <td class="r hl">7 W</td><td class="r dim">0.7 %</td>
+          <td class="r hl">7 W</td><td class="r dim">0.6 %</td>
         </tr>
         <tr>
           <td class="dim">6</td><td>Teras / Luar</td><td>18 W</td><td>—</td>
-          <td class="r hl">18 W</td><td class="r dim">1.9 %</td>
+          <td class="r hl">18 W</td><td class="r dim">1.7 %</td>
         </tr>
       </tbody>
       <tfoot>
         <tr class="tfoot">
           <td colspan="4"><b>TOTAL KEBUTUHAN DAYA</b></td>
-          <td class="r"><b style="color:var(--pri-light)">940 W</b></td>
-          <td class="r"><b style="color:var(--green-light)">72.3 %</b></td>
+          <td class="r"><b style="color:var(--pri-light)">1085 W</b></td>
+          <td class="r"><b style="color:var(--green-light)">100 %</b></td>
         </tr>
       </tfoot>
     </table>
@@ -417,8 +417,9 @@
         <div class="sld-info-title">📐 VALIDASI KAPASITAS PLN</div>
         <div class="sld-info-text">
           <b style="color:var(--text)">Daya PLN terpasang:</b> 1300 VA → Daya aktif maks ≈ <b style="color:var(--pri-light)">1170 W</b> (cos φ = 0.9)<br>
-          <b style="color:var(--text)">Total beban terpasang:</b> <b style="color:var(--pri-light)">940 W</b> (72.3% dari kapasitas)<br>
-          <b style="color:var(--green-light)">✓ Kapasitas 1300 VA LAYAK</b> — Masih ada cadangan daya 230 W untuk kebutuhan beban tambahan di masa depan.
+          <b style="color:var(--text)">Total beban terpasang:</b> <b style="color:var(--pri-light)">1085 W</b> (lampu 85 W + stopkontak 1000 W)<br>
+          <b style="color:var(--text)">Beban maksimum:</b> 85 W + (1000 W × faktor kebutuhan 0.8) = <b style="color:var(--pri-light)">885 W</b> (75.6% dari kapasitas, di bawah batas 80%)<br>
+          <b style="color:var(--green-light)">✓ Kapasitas 1300 VA LAYAK</b> — Masih ada cadangan daya 285 W untuk kebutuhan beban tambahan di masa depan.
         </div>
       </div>
     </div>
@@ -467,11 +468,11 @@
       <div style="margin-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;">
         <div style="background:rgba(59,130,246,0.06);border:1px solid rgba(59,130,246,0.2);border-radius:3px;padding:12px 16px;">
           <div style="font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--blue-light);letter-spacing:1px;margin-bottom:6px;">GRUP 1 — PENCAHAYAAN</div>
-          <div style="font-size:12px;color:var(--text-dim);line-height:1.7;">MCB 6A → Sirkit lampu seluruh ruangan (Ruang Tamu, Kamar, Dapur, KM, Teras). Total: 65 W</div>
+          <div style="font-size:12px;color:var(--text-dim);line-height:1.7;">MCB 6A → Sirkit lampu seluruh ruangan (Ruang Tamu, Kamar, Dapur, KM, Teras). Total: 85 W</div>
         </div>
         <div style="background:rgba(245,158,11,0.06);border:1px solid rgba(245,158,11,0.2);border-radius:3px;padding:12px 16px;">
           <div style="font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--pri-light);letter-spacing:1px;margin-bottom:6px;">GRUP 2 — STOPKONTAK</div>
-          <div style="font-size:12px;color:var(--text-dim);line-height:1.7;">MCB 10A → Sirkit stopkontak daya (Ruang Tamu, Kamar Utama, Kamar 2, Dapur). Total: 875 W</div>
+          <div style="font-size:12px;color:var(--text-dim);line-height:1.7;">MCB 10A → Sirkit stopkontak daya (Ruang Tamu, Kamar Utama, Kamar 2, Dapur). Total terpasang: 1000 W</div>
         </div>
         <div style="background:rgba(16,185,129,0.05);border:1px solid rgba(16,185,129,0.15);border-radius:3px;padding:12px 16px;">
           <div style="font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--green-light);letter-spacing:1px;margin-bottom:6px;">GROUNDING SISTEM</div>
@@ -572,7 +573,7 @@
         <tfoot>
           <tr class="tfoot">
             <td colspan="6"><b>TOTAL BIAYA MATERIAL</b></td>
-            <td class="r"><b style="color:var(--pri-light)">Rp 3.341.000</b></td>
+            <td class="r"><b style="color:var(--pri-light)">Rp 3.416.000</b></td>
           </tr>
         </tfoot>
       </table>
@@ -598,7 +599,7 @@
             <td class="dim">1</td>
             <td>Material Instalasi</td>
             <td class="dim">Kabel, MCB, Fitting, Lampu, Conduit, dll.</td>
-            <td class="r hl">3.341.000</td>
+            <td class="r hl">3.416.000</td>
           </tr>
           <tr>
             <td class="dim">2</td>
@@ -628,13 +629,13 @@
             <td class="dim">6</td>
             <td>Biaya Tak Terduga (10%)</td>
             <td class="dim">Cadangan biaya tidak terduga</td>
-            <td class="r hl">657.100</td>
+            <td class="r hl">664.600</td>
           </tr>
         </tbody>
         <tfoot>
           <tr class="tfoot">
             <td colspan="3"><b>TOTAL ANGGARAN PROYEK</b></td>
-            <td class="r"><b style="color:var(--pri-light)">Rp 7.228.100</b></td>
+            <td class="r"><b style="color:var(--pri-light)">Rp 7.310.600</b></td>
           </tr>
         </tfoot>
       </table>
@@ -643,23 +644,23 @@
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;">
         <div style="text-align:center;">
           <div style="font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--text-dim);letter-spacing:1px;margin-bottom:6px;">MATERIAL</div>
-          <div style="font-family:'Rajdhani',sans-serif;font-size:22px;font-weight:700;color:var(--pri)">46.2 %</div>
-          <div style="font-size:11px;color:var(--text-dim);">Rp 3.341.000</div>
+          <div style="font-family:'Rajdhani',sans-serif;font-size:22px;font-weight:700;color:var(--pri)">46.7 %</div>
+          <div style="font-size:11px;color:var(--text-dim);">Rp 3.416.000</div>
         </div>
         <div style="text-align:center;">
           <div style="font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--text-dim);letter-spacing:1px;margin-bottom:6px;">JASA</div>
-          <div style="font-family:'Rajdhani',sans-serif;font-size:22px;font-weight:700;color:var(--blue)">21.2 %</div>
+          <div style="font-family:'Rajdhani',sans-serif;font-size:22px;font-weight:700;color:var(--blue)">20.9 %</div>
           <div style="font-size:11px;color:var(--text-dim);">Rp 1.530.000</div>
         </div>
         <div style="text-align:center;">
           <div style="font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--text-dim);letter-spacing:1px;margin-bottom:6px;">PLN + IZIN</div>
-          <div style="font-family:'Rajdhani',sans-serif;font-size:22px;font-weight:700;color:var(--green)">18.7 %</div>
+          <div style="font-family:'Rajdhani',sans-serif;font-size:22px;font-weight:700;color:var(--green)">18.5 %</div>
           <div style="font-size:11px;color:var(--text-dim);">Rp 1.350.000</div>
         </div>
         <div style="text-align:center;">
           <div style="font-family:'Share Tech Mono',monospace;font-size:10px;color:var(--text-dim);letter-spacing:1px;margin-bottom:6px;">LAIN-LAIN</div>
           <div style="font-family:'Rajdhani',sans-serif;font-size:22px;font-weight:700;color:var(--red)">13.9 %</div>
-          <div style="font-size:11px;color:var(--text-dim);">Rp 1.007.100</div>
+          <div style="font-size:11px;color:var(--text-dim);">Rp 1.014.600</div>
         </div>
       </div>
     </div>
@@ -815,7 +816,7 @@
           <div><span style="color:var(--green)">✓</span> Sistem grounding berfungsi baik</div>
           <div><span style="color:var(--green)">✓</span> MCB trip test normal</div>
           <div><span style="color:var(--green)">✓</span> Seluruh 18 titik berfungsi</div>
-          <div><span style="color:var(--green)">✓</span> Uji beban penuh 940 W aman</div>
+          <div><span style="color:var(--green)">✓</span> Uji beban maksimum 885 W aman</div>
           <div><span style="color:var(--green)">✓</span> SLO PLN siap diajukan</div>
         </div>
       </div>
@@ -830,7 +831,7 @@
       <li>Seluruh instalasi menggunakan kabel berstandar SNI — aman untuk pemakaian jangka panjang.</li>
       <li>Dua grup sirkit terpisah (pencahayaan & stopkontak) meningkatkan keandalan sistem dan memudahkan troubleshooting.</li>
       <li>Sistem grounding terpasang dengan resistansi 3.2 Ω — melindungi penghuni dari bahaya sengatan listrik.</li>
-      <li>Kapasitas daya 1300 VA masih memiliki cadangan 230 W — fleksibel untuk penambahan beban di masa depan.</li>
+      <li>Kapasitas daya 1300 VA masih memiliki cadangan 285 W — fleksibel untuk penambahan beban di masa depan.</li>
       <li>Dokumentasi as-built drawing dan laporan evaluasi lengkap untuk keperluan SLO PLN.</li>
     </ul>
   </div>
